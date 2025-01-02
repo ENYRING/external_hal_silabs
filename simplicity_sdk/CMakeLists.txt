@@ -133,6 +133,7 @@ if(NOT SILABS_DEVICE_FAMILY_NUMBER EQUAL "21")
   )
 endif()
 
+zephyr_sources_ifdef(CONFIG_SOC_GECKO_ACMP         platform/emlib/src/em_acmp.c)
 zephyr_sources_ifdef(CONFIG_SOC_GECKO_IADC         platform/emlib/src/em_iadc.c)
 zephyr_sources_ifdef(CONFIG_SOC_GECKO_BURTC        platform/emlib/src/em_burtc.c)
 zephyr_sources_ifdef(CONFIG_SOC_GECKO_CMU          platform/emlib/src/em_cmu.c)
