@@ -512,6 +512,7 @@ typedef enum IRQn{
 #include "efr32mg24_semailbox.h"
 #include "efr32mg24_mvp.h"
 #include "efr32mg24_devinfo.h"
+#include "efr32mg24_rmu.h"
 
 /* Custom headers for LDMAXBAR and PRS mappings */
 #include "efr32mg24_prs_signals.h"
