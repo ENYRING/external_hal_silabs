@@ -198,22 +198,22 @@ typedef struct {
 
 /** Suggested default configuration for WDOG initialization structure. */
 #if defined(_WDOG_CFG_MASK) && defined(_WDOG_CFG_EM1RUN_MASK)
-#define WDOG_INIT_DEFAULT                                                                     \
-  {                                                                                           \
-    true,                     /* Start Watchdog when initialization is done. */               \
-    false,                    /* WDOG is not counting during debug halt. */                   \
-    false,                    /* The clear bit will clear the WDOG counter. */                \
-    false,                    /* WDOG is not counting when in EM1. */                         \
-    false,                    /* WDOG is not counting when in EM2. */                         \
-    false,                    /* WDOG is not counting when in EM3. */                         \
-    false,                    /* EM4 can be entered. */                                       \
-    false,                    /* PRS Source 0 missing event will not trigger a WDOG reset. */ \
-    false,                    /* PRS Source 1 missing event will not trigger a WDOG reset. */ \
-    false,                    /* Do not lock WDOG configuration. */                           \
-    wdogPeriod_256k,          /* Set longest possible timeout period. */                      \
-    wdogWarnDisable,          /* Disable warning interrupt. */                                \
-    wdogIllegalWindowDisable, /* Disable illegal window interrupt. */                         \
-    false                     /* Do not disable reset. */                                     \
+#define WDOG_INIT_DEFAULT                                                                       \
+  {                                                                                             \
+      true,                     /* Start Watchdog when initialization is done. */               \
+      false,                    /* WDOG is not counting during debug halt. */                   \
+      false,                    /* The clear bit will clear the WDOG counter. */                \
+      true,                     /* WDOG is counting when in EM1. */                             \
+      false,                    /* WDOG is not counting when in EM2. */                         \
+      false,                    /* WDOG is not counting when in EM3. */                         \
+      false,                    /* EM4 can be entered. */                                       \
+      false,                    /* PRS Source 0 missing event will not trigger a WDOG reset. */ \
+      false,                    /* PRS Source 1 missing event will not trigger a WDOG reset. */ \
+      false,                    /* Do not lock WDOG configuration. */                           \
+      wdogPeriod_256k,          /* Set longest possible timeout period. */                      \
+      wdogWarnDisable,          /* Disable warning interrupt. */                                \
+      wdogIllegalWindowDisable, /* Disable illegal window interrupt. */                         \
+      false                     /* Do not disable reset. */                                     \
   }
 #elif defined(_WDOG_CFG_MASK)
 #define WDOG_INIT_DEFAULT                                                                     \
