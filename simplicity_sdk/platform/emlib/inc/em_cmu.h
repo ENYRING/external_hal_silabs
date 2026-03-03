@@ -843,8 +843,8 @@ typedef struct {
 /** Default LFXO initialization values for XTAL mode. */
 #define CMU_LFXOINIT_DEFAULT                      \
   {                                               \
-    1,                                            \
-    38,                                           \
+    0,                                            \
+    23,                                           \
     cmuLfxoStartupDelay_4KCycles,                 \
     cmuLfxoOscMode_Crystal,                       \
     false,                  /* highAmplitudeEn */ \
