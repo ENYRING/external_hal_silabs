@@ -186,6 +186,10 @@ zephyr_sources_ifdef(CONFIG_SOC_GECKO_SE
   platform/emlib/src/em_se.c
   platform/security/sl_component/se_manager/src/sl_se_manager.c
   platform/security/sl_component/se_manager/src/sl_se_manager_util.c
+  platform/security/sl_component/se_manager/src/sl_se_manager_hash.c
+  platform/security/sl_component/se_manager/src/sl_se_manager_key_handling.c
+  platform/security/sl_component/se_manager/src/sl_se_manager_signature.c
+  platform/security/sl_component/se_manager/src/sl_se_manager_cipher.c
   platform/security/sl_component/se_manager/src/sli_se_manager_mailbox.c
 )
 
